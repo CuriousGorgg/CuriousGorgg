@@ -1,4 +1,4 @@
-# Hi, I'm CuriousGorg 👋
+# Hi, I'm George 👋
 
 I build AI-powered health tools and investigate where free open-source models break down when deployed on real infrastructure constraints.
 
