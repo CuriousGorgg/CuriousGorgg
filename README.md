@@ -1,36 +1,31 @@
-# Hi, I'm George 👋
+# Hi, I'm CuriousGorg — an AI researcher building health tools on Hugging Face.
 
-I build AI-powered health tools and investigate where free open-source models break down when deployed on real infrastructure constraints.
+## What I'm Working On
+
+**SymptomSense** — a free conversational AI symptom checker. Describe your symptoms in plain language, get a structured differential with likelihood ratings and follow-up questions. Built on Gradio + Mistral-7B via HF Inference API.
+
+The core research question: what happens when you try to build a medical AI tool under real free-tier infrastructure constraints? The answer involves OOM crashes, rate limits, cold-start latency, and exponential backoff retry logic.
 
 ---
 
 ## Spaces
 
-| Space | What it does |
-|-------|-------------|
-| [Space 1 — First Domain Build](#) | *(paste your Space 1 URL and one-line description here)* |
-| [Space 2 — The Rudimentary Build](#) | *(paste your Space 2 URL and one-line description here)* |
-| [Space 3 — SymptomSense](https://huggingface.co/spaces/CuriousGorg/symptom-sense) | A conversational AI health guide that takes your symptoms, lists possible conditions with likelihood ratings, and asks follow-up questions to narrow the picture — built free on Hugging Face using Mistral-7B. |
-
----
-
-## Currently Working On
-
-- Documenting how a single Gradio version jump (4 → 6) introduced five breaking API changes and forced a full architectural rewrite of my Space
-- Investigating whether medical-domain fine-tuned models (BioMistral, MedAlpaca) are viable on free-tier HF compute — spoiler: they're not, yet
+| Space | Description |
+|---|---|
+| [SymptomSense](https://huggingface.co/spaces/CuriousGorg/SymptomSense) | Space 3 — Post-move build. Full retry logic, authenticated HF API. The working version. |
+| [V2](https://huggingface.co/spaces/CuriousGorg/V2) | Space 2 — The wall. Documents what breaks before you add retry logic. |
+| [My Health Explainer](https://huggingface.co/spaces/CuriousGorg/My_Health_Explainer) | Space 1 — First domain build. Medical term explainer. |
 
 ---
 
 ## Research
 
-- 📄 [Research Journal](#) — 8 entries tracking every wall I hit and how I got around it
-- 📑 [Research Paper](#) — A documented investigation into free-tier LLM deployment constraints for health AI applications
+- [Research Journal](https://github.com/CuriousGorgg/Health-Medicine-Explainer/blob/main/research-journal.md) — 8 weeks of build notes, failures, and pivots
+- [Research Paper](https://github.com/CuriousGorgg/Health-Medicine-Explainer/blob/main/PAPER.md) — SymptomSense: Building a Free-Tier AI Health Symptom Checker and the Infrastructure Constraints That Shaped It
+- [Demo Day Slides](https://github.com/CuriousGorgg/Health-Medicine-Explainer/blob/main/slides.md)
 
 ---
 
-## Hugging Face
+## HF Profile
 
-- 🔗 [HF Profile](https://huggingface.co/CuriousGorg)
-- 📦 [Collection — SymptomSense: The Toolbox](https://huggingface.co/collections/CuriousGorg/) — 15 models and Spaces I considered, used, and rejected on the way to Space 3
-
----
+[huggingface.co/CuriousGorg](https://huggingface.co/CuriousGorg) — Models, spaces, and a collection of tools I've tested and annotated.
